@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* NAVBAR UPGRADE */
+nav {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+
+  background: rgba(2, 6, 23, 0.7);
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  z-index: 1000;
+}
+
+nav h2 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #38bdf8;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav a {
+  position: relative;
+  color: #cbd5f5;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+/* Hover underline effect */
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background: #38bdf8;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+header {
+  text-align: center;
+  padding: 120px 20px 80px; /* better vertical balance */
+}
+
+header h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2; /* FIXES your line gap issue */
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 18px;
+  color: #94a3b8;
+  line-height: 1.5; /* clean spacing */
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #38bdf8;
+  padding: 10px 20px;
+  color: black;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-container span {
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.project-card {
+  background: #1e293b;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.project-card a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+#contact a {
+  color: #38bdf8;
+}
